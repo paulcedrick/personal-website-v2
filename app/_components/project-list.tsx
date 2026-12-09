@@ -12,8 +12,25 @@ type Project = {
   liveUrl?: string;
 };
 
-// Placeholder projects - replace with real GitHub repos later
 const projects: Project[] = [
+  {
+    id: "openartifactd",
+    title: "openartifactd",
+    description:
+      "A self-hosted artifact server for AI agents. Any agent or script publishes an HTML page over MCP or HTTP and gets back a private, versioned link that only people who can sign in can open. Untrusted pages are sandboxed on their own subdomain, and it runs as one Bun process with Postgres and local or S3 storage.",
+    technologies: ["TypeScript", "Bun", "Hono", "TanStack Start", "Postgres", "MCP"],
+    githubUrl: "https://github.com/paulcedrick/openartifactd",
+    liveUrl: "https://paulcedrick.github.io/openartifactd/",
+  },
+  {
+    id: "oxlint-plugin-boundaries",
+    title: "oxlint-plugin-boundaries",
+    description:
+      "An oxlint plugin that enforces architectural boundaries: declare which parts of a codebase may import which, and it flags every disallowed import. It needs no module resolver setup and works across Bun, npm, pnpm and Yarn monorepos as well as single-package apps with path aliases.",
+    technologies: ["TypeScript", "oxlint", "Oxc", "Bun"],
+    githubUrl: "https://github.com/paulcedrick/oxlint-plugin-boundaries",
+    liveUrl: "https://www.npmjs.com/package/oxlint-plugin-boundaries",
+  },
   {
     id: "personal-website",
     title: "Personal Website",
@@ -21,14 +38,6 @@ const projects: Project[] = [
       "My portfolio website built with Next.js, Tailwind CSS, and deployed with SST on AWS. Features a refined minimalist design with champagne gold accents.",
     technologies: ["Next.js", "TypeScript", "Tailwind CSS", "SST", "AWS"],
     githubUrl: "https://github.com/paulcedrick/personal-website-v2",
-  },
-  {
-    id: "project-2",
-    title: "Coming Soon",
-    description:
-      "More projects will be added here. Check back soon or visit my GitHub profile for the latest work.",
-    technologies: ["TypeScript", "React", "Node.js"],
-    githubUrl: "https://github.com/paulcedrick",
   },
 ];
 
