@@ -18,7 +18,14 @@ const projects: Project[] = [
     title: "openartifactd",
     description:
       "A self-hosted artifact server for AI agents. Any agent or script publishes an HTML page over MCP or HTTP and gets back a private, versioned link that only people who can sign in can open. Untrusted pages are sandboxed on their own subdomain, and it runs as one Bun process with Postgres and local or S3 storage.",
-    technologies: ["TypeScript", "Bun", "Hono", "TanStack Start", "Postgres", "MCP"],
+    technologies: [
+      "TypeScript",
+      "Bun",
+      "Hono",
+      "TanStack Start",
+      "PostgreSQL",
+      "MCP",
+    ],
     githubUrl: "https://github.com/paulcedrick/openartifactd",
     liveUrl: "https://paulcedrick.github.io/openartifactd/",
   },
@@ -26,8 +33,8 @@ const projects: Project[] = [
     id: "oxlint-plugin-boundaries",
     title: "oxlint-plugin-boundaries",
     description:
-      "An oxlint plugin that enforces architectural boundaries: declare which parts of a codebase may import which, and it flags every disallowed import. It needs no module resolver setup and works across Bun, npm, pnpm and Yarn monorepos as well as single-package apps with path aliases.",
-    technologies: ["TypeScript", "oxlint", "Oxc", "Bun"],
+      "A resolver-less, config-driven Oxlint plugin (with ESLint v9 compatibility) that enforces architectural boundaries: declare which parts of a codebase may import which, and it flags every disallowed import across Bun, npm, pnpm, and Yarn monorepos or single-package apps with path aliases.",
+    technologies: ["TypeScript", "Oxlint", "ESLint v9", "Oxc", "Bun"],
     githubUrl: "https://github.com/paulcedrick/oxlint-plugin-boundaries",
     liveUrl: "https://www.npmjs.com/package/oxlint-plugin-boundaries",
   },
