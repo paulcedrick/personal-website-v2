@@ -17,8 +17,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Paul Cedrick Artigo | Software Engineer",
-  description: "Software Engineer based in the Philippines",
+  title: "Paul Cedrick Artigo | Senior Product Engineer",
+  description:
+    "Senior Product & Software Engineer based in the Philippines—shipping full-stack web products, AI-native workflows, and open-source developer tools.",
   robots: {
     index: false,
     follow: true,
@@ -33,14 +34,16 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Paul Cedrick Artigo | Software Engineer",
-    description: "Software Engineer based in the Philippines",
+    title: "Paul Cedrick Artigo | Senior Product Engineer",
+    description:
+      "Senior Product & Software Engineer based in the Philippines—shipping full-stack web products, AI-native workflows, and open-source developer tools.",
     url: "https://paulcedrick.com",
     siteName: "Paul Cedrick Artigo",
   },
   twitter: {
-    title: "Paul Cedrick Artigo | Software Engineer",
-    description: "Software Engineer based in the Philippines",
+    title: "Paul Cedrick Artigo | Senior Product Engineer",
+    description:
+      "Senior Product & Software Engineer based in the Philippines—shipping full-stack web products, AI-native workflows, and open-source developer tools.",
   },
 };
 

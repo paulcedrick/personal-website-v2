@@ -60,7 +60,7 @@ export default function HomeContent({ articles }: HomeContentProps) {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
               >
-                Software Engineer
+                Senior Product Engineer
               </motion.p>
 
               <motion.div
@@ -70,9 +70,7 @@ export default function HomeContent({ articles }: HomeContentProps) {
                 transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               >
                 <p>
-                  I&apos;m a software engineer based in the Philippines. I work not
-                  just in frontend but also backend including designing the
-                  infrastructure. Despite my current role, I consider myself as a{" "}
+                  I&apos;m a{" "}
                   <a
                     href="https://posthog.com/blog/product-engineer-vs-software-engineer"
                     target="_blank"
@@ -80,8 +78,11 @@ export default function HomeContent({ articles }: HomeContentProps) {
                     className="text-accent hover:text-accent-hover transition-colors duration-200 underline underline-offset-4"
                   >
                     Product Engineer
-                  </a>
-                  .
+                  </a>{" "}
+                  and Senior Software Engineer based in the Philippines with 10+
+                  years of experience shipping full-stack web products—combining
+                  thoughtful architecture, close design partnership, and
+                  high-leverage AI tooling.
                 </p>
               </motion.div>
             </section>

@@ -37,11 +37,9 @@ export default function Sidebar() {
         <h1 className="font-serif text-heading-1 text-text-primary">
           Paul Artigo
         </h1>
-        <p className="text-lg text-text-muted">Software Engineer</p>
+        <p className="text-lg text-text-muted">Senior Product Engineer</p>
         <p className="text-sm text-text-secondary max-w-[280px] leading-relaxed">
-          I&apos;m a software engineer based in the Philippines. I work not
-          just in frontend but also backend including designing the
-          infrastructure. Despite my current role, I consider myself as a{" "}
+          I&apos;m a{" "}
           <a
             href="https://posthog.com/blog/product-engineer-vs-software-engineer"
             target="_blank"
@@ -49,8 +47,10 @@ export default function Sidebar() {
             className="text-accent hover:text-accent-hover transition-colors duration-200 underline underline-offset-4"
           >
             Product Engineer
-          </a>
-          .
+          </a>{" "}
+          and Senior Software Engineer based in the Philippines with 10+ years
+          of experience shipping full-stack web products—combining thoughtful
+          architecture, close design partnership, and high-leverage AI tooling.
         </p>
       </motion.div>
 
